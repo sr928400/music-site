@@ -1,0 +1,77 @@
+body {background-color: lightgoldenrodyellow;
+text-align: center;
+font-size: larger;}
+
+#hero {
+    background-image: url(images/gypsydancing.jpg); 
+    background-size: cover;
+    background-position: center;
+    height: 40vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+
+  .hero-text {
+    background-color: rgba(0, 0, 0, 0.5); 
+    padding: 2rem;
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+  }
+
+  .artist-name {
+    font-size: 2.5rem;
+    margin: 0;
+  }
+
+  .tagline {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+  }
+
+  nav {display: flex;
+flex-direction: column;
+justify-content: space-evenly;}
+
+#album-cards {
+    text-align: center;
+    font-size: larger;
+    display: flex;
+    flex-direction: column;
+}
+
+.live {
+    background: #96a9a5;
+}
+
+.love {
+    background: #bad446;
+}
+
+.dance {
+    background: #946ea1;
+}
+
+.fourth {
+    background: #f12020e1;
+}
+
+
+.albums {
+    background-color: lightgoldenrodyellow;
+    height: 500px;
+}
+
+@media screen and (min-width: 600px) {
+  body {
+    background-color: lightgoldenrodyellow;
+  }
+  nav {flex-direction: row;
+background-color: lightpink;}
+
+#album-cards {height: 700px;
+    flex-direction: row;}
+}
